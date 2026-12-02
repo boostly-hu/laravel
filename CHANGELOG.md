@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.1
+
+Laravel 13 támogatás. **Nincs breaking change** — csak a függőség-tartományok
+bővültek.
+
+- `illuminate/support` és `illuminate/http`: `^13.0` is engedélyezett.
+- Fejlesztői függőségek: `orchestra/testbench` `^11.0`, `phpunit/phpunit` `^12.0`.
+- A tesztek Laravel 13-on (testbench 11, PHPUnit 12) és Laravel 12-n is zöldek.
+
 ## v0.3.0
 
 A `BoostlyLead` DTO új mezőkkel bővült, a Boostly szerver bővített
